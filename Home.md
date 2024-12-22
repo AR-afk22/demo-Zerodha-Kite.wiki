@@ -29,7 +29,7 @@ _**Disclaimer: This is an example of software documentation and help content on 
 
 1. Log into the Kite app using your credentials.
 2. Head to the "Watchlist" tab.
-3. Search for stocks you are interested in watching market trends for. 
+3. Search for stocks you are interested in watching market trends for.
+![kite wishlist](https://github.com/user-attachments/assets/1580ae93-d4a8-41ab-9353-aff8b6a3bad3) 
 4. Click the "+" sign next to the stock and add them to your wishlist.
 
-![kite wishlist](https://github.com/user-attachments/assets/1580ae93-d4a8-41ab-9353-aff8b6a3bad3)
