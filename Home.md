@@ -2,11 +2,10 @@ _**Disclaimer: This is an example of software documentation and help content on 
 
 # Table of Contents
 
-1. What is the Kite App?
-2. Prerequisites to Using the Kite App
-3. How to Add Funds to Wallet Through the Kite App
-4. How to Add Equity Stocks to Your Wishlist
-5. How to Buy Equity Stocks on the Kite App
+1. [What is the Kite App](#what-is-the-kite-app)
+2. [Prerequisites to Using the Kite App](#prerequisites-to-using-the-kite-app)
+3. [How to Add Funds to Wallet Through the Kite App](#how-to-add-funds-to-wallet-through-the-kite-app)
+4. [How to Add Equity Stocks to Your Wishlist](#how-to-add-equity-stocks-to-your-wishlist)
 
 # What is the Kite App?
 <p> The Zerodha Kite app allows individual investors to invest in various stocks and funds through the Kite app. Upcoming IPOs are also intimated to users on the app, allowing them to invest as per their capabilities and interests. The trading platform offers a range of instruments and indices to choose from. </p>
@@ -33,6 +32,4 @@ _**Disclaimer: This is an example of software documentation and help content on 
 3. Search for stocks you are interested in watching market trends for. 
 4. Click the "+" sign next to the stock and add them to your wishlist.
 
-![kite wishlist](https://github.com/user-attachments/assets/475eb68e-a6b6-4772-bc16-f08b2c7ddd96)
-
-### 
+![kite wishlist](https://github.com/user-attachments/assets/1580ae93-d4a8-41ab-9353-aff8b6a3bad3)
