@@ -33,3 +33,6 @@ _**Disclaimer: This is an example of software documentation and help content on 
 3. Search for stocks you are interested in watching market trends for. 
 4. Click the "+" sign next to the stock and add them to your wishlist.
 
+![kite wishlist](https://github.com/user-attachments/assets/475eb68e-a6b6-4772-bc16-f08b2c7ddd96)
+
+### 
