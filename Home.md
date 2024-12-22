@@ -19,10 +19,17 @@ _**Disclaimer: This is an example of software documentation and help content on 
 ### How to Add Funds to Wallet Through the Kite App
 <p> Adding funds to the wallet used for the trading platform is often the first step before you can start investing through the platform. Follow the steps mentioned below to learn how funds can be added to through Zerodha Kite wallet. </p>
 
-1. Launch the Kite app and head to the "Funds" tab.
+1. Log into the Kite app and navigate to the user section. 
+2. Click on "Funds" under Account.
 2. Click on "Add Funds" and enter the amount you wish to deposit into your wallet. 
 3. Enter the amount and select the payment method you wish to use. 
 4. Approve the transfer and you will be shown a message confirming that your funds have been deposited.
 
 ### How to Add Equity Stocks to Your Wishlist
+<p> Among the instruments offered for investment through the Kite trading app, equity is often the one most beginner investors choose to buy. They are often the easiest to monitor by individual investors, which significantly enhances their appeal among traders on Kite. Read below to learn how to add equity stocks to your wishlist on the Zerodha Kite app. </p>
+
+1. Log into the Kite app using your credentials.
+2. Head to the "Watchlist" tab.
+3. Search for stocks you are interested in watching market trends for. 
+4. Click the "+" sign next to the stock and add them to your wishlist.
 
