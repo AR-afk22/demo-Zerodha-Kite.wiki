@@ -1,4 +1,8 @@
+# A Quick Starter Guide to Zerodha Kite
+
 _**Disclaimer: This is an example of software documentation and help content on GitHub Wiki for Abheri Raychaudhuri's technical writing portfolio. Abheri Raychaudhuri is not associated with Zerodha in any way.**_
+
+<p> This quick-starter guide to Zerodha Kite aims to introduce users to identifying and buying stocks on Zerodha's Kite appp. It covers a very few topics in brief, namely, adding funds to your Zerodha wallet as well as wishlisting stocks on the app. </p>
 
 # Table of Contents
 
@@ -11,9 +15,10 @@ _**Disclaimer: This is an example of software documentation and help content on 
 <p> The Zerodha Kite app allows individual investors to invest in various stocks and funds through the Kite app. Upcoming IPOs are also intimated to users on the app, allowing them to invest as per their capabilities and interests. The trading platform offers a range of instruments and indices to choose from. </p>
 
 ## Prerequisites to Using the Kite App
-* Android or iOS-enabled smartphone
-* Zerodha Kite app
-* Online banking means through UPI or netbanking
+
+| Smartphone Requirement | Application | Payment Mode |
+--- | --- | ---
+| Android or iOS | Zerodha Kite App | UPI or Netbanking
 
 ### How to Add Funds to Wallet Through the Kite App
 <p> Adding funds to the wallet used for the trading platform is often the first step before you can start investing through the platform. Follow the steps mentioned below to learn how funds can be added to through Zerodha Kite wallet. </p>
