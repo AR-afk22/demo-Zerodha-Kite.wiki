@@ -2,7 +2,7 @@
 
 _**Disclaimer: This is an example of software documentation and help content on GitHub Wiki for Abheri Raychaudhuri's technical writing portfolio. Abheri Raychaudhuri is not associated with Zerodha in any way.**_
 
-<p> This quick-starter guide to Zerodha Kite aims to introduce users to identifying and buying stocks on Zerodha's Kite appp. It covers a very few topics in brief, namely, adding funds to your Zerodha wallet as well as wishlisting stocks on the app. </p>
+<p> This quick-start guide to Zerodha Kite aims to introduce users to identifying and buying stocks on Zerodha's Kite appp. It covers a very few topics in brief, namely, adding funds to your Zerodha wallet as well as wishlisting stocks on the app. </p>
 
 # Table of Contents
 
